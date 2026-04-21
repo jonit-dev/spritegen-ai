@@ -1,0 +1,6 @@
+{
+  "name": "SpriteGen AI",
+  "description": "Aseprite-style AI spritesheet generator with grid slicing and animation preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
